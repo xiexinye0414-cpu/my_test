@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = (import.meta as any).env.VITE_SUPABASE_URL;
-const supabaseAnonKey = (import.meta as any).env.VITE_SUPABASE_ANON_KEY;
+const supabaseUrl = (import.meta as any).env.https://byzihwubgqivjzhazrmr.supabase.co;
+const supabaseAnonKey = (import.meta as any).sb_publishable_dUZbVB1fAnZtUiZ_uUQWXg_GoXkS9dZ;
 
 if (!supabaseUrl || !supabaseAnonKey) {
   console.warn('Supabase credentials are missing. Check your .env file.');
